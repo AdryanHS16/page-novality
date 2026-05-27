@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useMotionValue } from "framer-motion";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { PROJECTS_DATA, PROJECTS_SECTION } from "@/lib/constants";
 import type { Project } from "@/lib/types";
 import { SectionHeader, Badge } from "@/components/ui/section-header";
@@ -75,12 +75,13 @@ function ProjectCard({ project, index }: ProjectCardProps) {
   );
 }
 
-function CarouselGradientEdges() {
+function CarouselEdgeMask({ children }: { children: ReactNode }) {
   return (
-    <>
-      <div className="absolute left-0 top-0 bottom-0 w-20 bg-linear-to-r from-[#0B0C10] to-transparent z-10 pointer-events-none" />
-      <div className="absolute right-0 top-0 bottom-0 w-20 bg-linear-to-l from-[#0B0C10] to-transparent z-10 pointer-events-none" />
-    </>
+    <div
+      className="relative [--fade:1.5rem] md:[--fade:2rem] [-webkit-mask-image:linear-gradient(to_right,transparent,black_var(--fade),black_calc(100%-var(--fade)),transparent)] [mask-image:linear-gradient(to_right,transparent,black_var(--fade),black_calc(100%-var(--fade)),transparent)]"
+    >
+      {children}
+    </div>
   );
 }
 
@@ -104,7 +105,10 @@ export function ShowcaseCarousel() {
   };
 
   return (
-    <section id="projetos" className="py-24 md:py-32 relative overflow-hidden">
+    <section
+      id="projetos"
+      className="pt-32 md:pt-40 pb-24 md:pb-32 relative overflow-hidden"
+    >
       <div className="max-w-7xl mx-auto px-6">
         <SectionHeader
           badge={PROJECTS_SECTION.badge}
@@ -113,22 +117,22 @@ export function ShowcaseCarousel() {
         />
 
         <div className="relative">
-          <CarouselGradientEdges />
-
-          <motion.div
-            ref={containerRef}
-            className="flex gap-6 cursor-grab active:cursor-grabbing"
-            drag="x"
-            dragConstraints={dragConstraints}
-            dragElastic={0.1}
-            style={{ x }}
-            onDragStart={() => setIsDragging(true)}
-            onDragEnd={() => setIsDragging(false)}
-          >
-            {PROJECTS_DATA.map((project, index) => (
-              <ProjectCard key={project.id} project={project} index={index} />
-            ))}
-          </motion.div>
+          <CarouselEdgeMask>
+            <motion.div
+              ref={containerRef}
+              className="flex gap-6 cursor-grab active:cursor-grabbing"
+              drag="x"
+              dragConstraints={dragConstraints}
+              dragElastic={0.1}
+              style={{ x }}
+              onDragStart={() => setIsDragging(true)}
+              onDragEnd={() => setIsDragging(false)}
+            >
+              {PROJECTS_DATA.map((project, index) => (
+                <ProjectCard key={project.id} project={project} index={index} />
+              ))}
+            </motion.div>
+          </CarouselEdgeMask>
 
           <motion.p
             initial={{ opacity: 0 }}

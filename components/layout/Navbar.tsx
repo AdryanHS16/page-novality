@@ -74,15 +74,15 @@ export function Navbar() {
 
   return (
     <motion.header
-      initial={{ y: -100, opacity: 0 }}
-      animate={{ y: 0, opacity: 1 }}
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
-      className={`fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[95%] max-w-6xl transition-all duration-300 ${
+      className={`fixed top-4 left-0 right-0 z-50 mx-auto w-[95%] max-w-6xl transition-all duration-300 ${
         scrolled ? "top-2" : "top-4"
       }`}
     >
       <nav
-        className={`flex items-center justify-between px-6 py-4 rounded-2xl border border-white/10 backdrop-blur-md transition-all duration-300 ${
+        className={`flex items-center justify-between px-6 py-4 rounded-2xl border border-white/10 backdrop-blur-md overflow-hidden transition-all duration-300 ${
           scrolled ? "bg-white/8 shadow-lg shadow-cyan-500/5" : "bg-white/5"
         }`}
       >

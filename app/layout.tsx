@@ -26,7 +26,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="pt-BR" className="bg-[#0B0C10]">
+    <html lang="pt-BR" className="scroll-pt-28 md:scroll-pt-32 bg-[#0B0C10]">
       <body className={`${inter.variable} font-sans antialiased bg-[#0B0C10]`}>
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
