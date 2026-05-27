@@ -4,53 +4,31 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Novality Dark Theme - Primary */
   --background: #0B0C10;
   --foreground: #FAFAFA;
-  
-  /* Card with glassmorphism base */
   --card: rgba(255, 255, 255, 0.05);
   --card-foreground: #FAFAFA;
-  
-  /* Popover */
   --popover: rgba(255, 255, 255, 0.08);
   --popover-foreground: #FAFAFA;
-  
-  /* Primary - Cyan/Turquoise accent */
   --primary: #00D9FF;
   --primary-foreground: #0B0C10;
-  
-  /* Secondary */
   --secondary: rgba(255, 255, 255, 0.1);
   --secondary-foreground: #FAFAFA;
-  
-  /* Muted - for paragraph text */
   --muted: rgba(255, 255, 255, 0.06);
   --muted-foreground: rgba(255, 255, 255, 0.75);
-  
-  /* Accent */
   --accent: #00D9FF;
   --accent-foreground: #0B0C10;
-  
-  /* Destructive */
   --destructive: #FF4757;
   --destructive-foreground: #FAFAFA;
-  
-  /* Border - subtle glass edges */
   --border: rgba(255, 255, 255, 0.1);
   --input: rgba(255, 255, 255, 0.1);
   --ring: #00D9FF;
-  
-  /* Charts */
   --chart-1: #00D9FF;
   --chart-2: #00B4D8;
   --chart-3: #0090A8;
   --chart-4: #48CAE4;
   --chart-5: #90E0EF;
-  
   --radius: 0.75rem;
-  
-  /* Sidebar */
   --sidebar: rgba(255, 255, 255, 0.03);
   --sidebar-foreground: #FAFAFA;
   --sidebar-primary: #00D9FF;
@@ -111,7 +89,7 @@
   }
 }
 
-/* Custom scrollbar for dark theme */
+/* Scrollbar — tema escuro */
 ::-webkit-scrollbar {
   width: 8px;
 }
@@ -129,7 +107,6 @@
   background: rgba(0, 217, 255, 0.5);
 }
 
-/* Smooth scrolling */
 html {
   scroll-behavior: smooth;
 }

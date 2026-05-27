@@ -1,7 +1,3 @@
-// ============================================
-// CONSTANTS - Novality Landing Page Data
-// ============================================
-
 import type {
   NavLink,
   HeroStat,
@@ -14,9 +10,7 @@ import type {
   TrustIndicator,
 } from './types'
 
-// ============================================
-// NAVIGATION
-// ============================================
+// Navegação
 export const NAV_LINKS: NavLink[] = [
   { name: 'Soluções', href: '#solucoes' },
   { name: 'Projetos', href: '#projetos' },
@@ -24,9 +18,7 @@ export const NAV_LINKS: NavLink[] = [
   { name: 'Contato', href: '#contato' },
 ]
 
-// ============================================
-// HERO SECTION
-// ============================================
+// Hero
 export const HERO_STATS: HeroStat[] = [
   { value: '50+', label: 'Projetos Entregues' },
   { value: '98%', label: 'Clientes Satisfeitos' },
@@ -43,9 +35,7 @@ export const HERO_CONTENT = {
   secondaryCta: 'Ver Projetos',
 }
 
-// ============================================
-// SOLUTIONS
-// ============================================
+// Soluções
 export const SOLUTIONS_DATA: Solution[] = [
   {
     id: 'automation',
@@ -83,9 +73,7 @@ export const SOLUTIONS_SECTION = {
     'Soluções de software que transformam a operação do seu negócio, reduzem custos e aceleram o crescimento.',
 }
 
-// ============================================
-// PROJECTS
-// ============================================
+// Projetos
 export const PROJECTS_DATA: Project[] = [
   {
     id: 'financehub',
@@ -137,9 +125,7 @@ export const PROJECTS_SECTION = {
   dragHint: '← Arraste para ver mais projetos →',
 }
 
-// ============================================
-// TECH STACK
-// ============================================
+// Stack tecnológica
 export const TECHNOLOGIES: Technology[] = [
   { name: 'Node.js', icon: '⬢' },
   { name: 'NestJS', icon: '🐱' },
@@ -167,9 +153,7 @@ export const TECH_SECTION = {
     'Utilizamos as tecnologias mais robustas do mercado para garantir segurança, escalabilidade e performance.',
 }
 
-// ============================================
-// CTA SECTION
-// ============================================
+// CTA
 export const CTA_CONTENT = {
   badge: 'Vamos conversar?',
   title: 'Pronto para transformar sua operação?',
@@ -198,9 +182,7 @@ export const TRUST_INDICATORS: TrustIndicator[] = [
   },
 ]
 
-// ============================================
-// FOOTER
-// ============================================
+// Rodapé
 export const FOOTER_LINKS: FooterLinkSection[] = [
   {
     title: 'Soluções',

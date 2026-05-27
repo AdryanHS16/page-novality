@@ -1,20 +1,13 @@
-// ============================================
-// TYPES & INTERFACES - Novality Landing Page
-// ============================================
-
-// Navigation
 export interface NavLink {
   name: string
   href: string
 }
 
-// Hero Section
 export interface HeroStat {
   value: string
   label: string
 }
 
-// Solutions
 export interface Solution {
   id: string
   iconPath: string
@@ -23,7 +16,6 @@ export interface Solution {
   benefits: string[]
 }
 
-// Projects
 export interface Project {
   id: string
   title: string
@@ -32,7 +24,6 @@ export interface Project {
   gradient: string
 }
 
-// Tech Stack
 export interface Technology {
   name: string
   icon: string
@@ -43,7 +34,6 @@ export interface TechMetric {
   label: string
 }
 
-// Footer
 export interface FooterLink {
   name: string
   href: string
@@ -60,13 +50,11 @@ export interface SocialLink {
   iconPath: string
 }
 
-// CTA Section
 export interface TrustIndicator {
   iconPath: string
   text: string
 }
 
-// Common Props
 export interface GlassCardProps {
   children: React.ReactNode
   className?: string
