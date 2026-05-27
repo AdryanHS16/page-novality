@@ -1,19 +1,19 @@
-import { Header } from "@/components/header"
-import { HeroSection } from "@/components/hero-section"
-import { SolutionsSection } from "@/components/solutions-section"
-import { ProjectsCarousel } from "@/components/projects-carousel"
-import { TechStackSection } from "@/components/tech-stack-section"
-import { CTASection } from "@/components/cta-section"
-import { Footer } from "@/components/footer"
+import { Navbar } from '@/components/layout/Navbar'
+import { Footer } from '@/components/layout/Footer'
+import { Hero } from '@/components/sections/Hero'
+import { Solutions } from '@/components/sections/Solutions'
+import { ShowcaseCarousel } from '@/components/sections/ShowcaseCarousel'
+import { TechStack } from '@/components/sections/TechStack'
+import { CTASection } from '@/components/sections/CTASection'
 
 export default function Home() {
   return (
     <main className="min-h-screen bg-[#0B0C10] overflow-x-hidden">
-      <Header />
-      <HeroSection />
-      <SolutionsSection />
-      <ProjectsCarousel />
-      <TechStackSection />
+      <Navbar />
+      <Hero />
+      <Solutions />
+      <ShowcaseCarousel />
+      <TechStack />
       <CTASection />
       <Footer />
     </main>
