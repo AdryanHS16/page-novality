@@ -1,8 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { HERO_CONTENT, HERO_STATS } from '@/lib/constants'
-import type { HeroStat } from '@/lib/types'
+import { HERO_CONTENT } from '@/lib/constants'
 import { AnimatedButton, ArrowIcon, ChevronDownIcon } from '@/components/ui/animated-button'
 
 // Hero — fundo animado
@@ -106,30 +105,6 @@ function HeroCTAButtons() {
   )
 }
 
-interface HeroStatsProps {
-  stats: HeroStat[]
-}
-
-function HeroStats({ stats }: HeroStatsProps) {
-  return (
-
-    <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.6, delay: 0.8 }}
-      className="flex flex-wrap items-center justify-center gap-8 md:gap-12 mt-16 pt-8 border-t border-white/10"
-    >
-      {stats.map((stat, index) => (
-
-        <div key={index} className="text-center">
-          <div className="text-2xl md:text-3xl font-bold text-[#FAFAFA]">{stat.value}</div>
-          <div className="text-sm text-[#FFFFFFBF]">{stat.label}</div>
-        </div>
-      ))}
-    </motion.div>
-  )
-}
-
 function ScrollIndicator() {
   return (
 
@@ -168,7 +143,6 @@ export function Hero() {
         <HeroTitle />
         <HeroDescription />
         <HeroCTAButtons />
-        <HeroStats stats={HERO_STATS} />
         <ScrollIndicator />
       </div>
 
