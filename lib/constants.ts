@@ -35,6 +35,44 @@ export const HERO_CONTENT = {
   secondaryCta: 'Ver Projetos',
 }
 
+export const STATS_SECTION = {
+  badge: 'Dados que orientam operação',
+  title: 'Visuais de produto que traduzem resultado com clareza',
+  description:
+    'Uma seção mais próxima de um produto real: contexto de negócio, métricas visíveis e interfaces que ajudam a vender a solução com mais impacto.',
+}
+
+export const STATS_SHOWCASES = [
+  {
+    id: 'lead-source',
+    eyebrow: 'Origem do lead',
+    title: 'Lead sem origem vira aposta.',
+    description:
+      'Registre campanha, canal, cidade e página de entrada para saber o que realmente gera oportunidade e onde vale investir mais energia comercial.',
+    bullets: [
+      'Origem de campanha identificada',
+      'Leads conectados ao funil',
+      'Menos decisão baseada em achismo',
+    ],
+    linkLabel: 'Ver como rastrear leads',
+    visual: 'revenue' as const,
+  },
+  {
+    id: 'follow-up',
+    eyebrow: 'Follow-up',
+    title: 'Proposta parada não vende sozinha.',
+    description:
+      'Automatize lembretes, respostas e acompanhamento para manter o cliente aquecido sem depender de um processo manual toda vez.',
+    bullets: [
+      'Mensagens acionadas no timing certo',
+      'Modelos conectados ao processo',
+      'Fluxo comercial mais consistente',
+    ],
+    linkLabel: 'Explorar automações de follow-up',
+    visual: 'assistant' as const,
+  },
+]
+
 // Soluções
 export const SOLUTIONS_DATA: Solution[] = [
   {
