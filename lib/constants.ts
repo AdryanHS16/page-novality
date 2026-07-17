@@ -12,6 +12,7 @@ import type {
 
 // Navegação
 export const NAV_LINKS: NavLink[] = [
+  { name: 'Resultados', href: '#resultados' },
   { name: 'Soluções', href: '#solucoes' },
   { name: 'Projetos', href: '#projetos' },
   { name: 'Tecnologias', href: '#tech' },
@@ -26,6 +27,7 @@ export const HERO_STATS: HeroStat[] = [
 ]
 
 export const HERO_CONTENT = {
+  brand: 'Novality',
   badge: 'Fábrica de Software B2B',
   titlePrefix: 'Sistemas robustos para',
   titleHighlight: 'empresas que precisam escalar',
@@ -36,10 +38,10 @@ export const HERO_CONTENT = {
 }
 
 export const STATS_SECTION = {
-  badge: 'Dados que orientam operação',
-  title: 'Visuais de produto que traduzem resultado com clareza',
+  badge: 'Resultados em operação',
+  title: 'Da origem do lead ao follow-up que fecha negócio',
   description:
-    'Uma seção mais próxima de um produto real: contexto de negócio, métricas visíveis e interfaces que ajudam a vender a solução com mais impacto.',
+    'Mostramos como a Novality transforma dados comerciais em decisões claras — com rastreamento, automação e interfaces pensadas para o dia a dia do time.',
 }
 
 export const STATS_SHOWCASES = [
