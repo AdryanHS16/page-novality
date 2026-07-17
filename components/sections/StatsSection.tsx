@@ -112,7 +112,7 @@ function ShowcaseRow({ item, index }: { item: StatsShowcase; index: number }) {
         className={reverse ? 'md:order-2' : undefined}
       >
         <p className="mb-5 text-sm font-medium text-cyan-400">{item.eyebrow}</p>
-        <h3 className="max-w-md text-3xl font-semibold leading-tight text-[#FAFAFA] md:text-5xl">
+        <h3 className="font-display max-w-md text-3xl leading-tight font-semibold text-[#FAFAFA] md:text-5xl">
           {item.title}
         </h3>
         <p className="mt-5 max-w-xl text-base leading-relaxed text-[#FFFFFFBF] md:text-lg">
@@ -152,7 +152,7 @@ function ShowcaseRow({ item, index }: { item: StatsShowcase; index: number }) {
 
 function StatsRail() {
   return (
-    <div className="mt-16 grid gap-4 md:grid-cols-3">
+    <div className="mt-16 grid gap-8 border-t border-white/10 pt-10 md:grid-cols-3 md:gap-0 md:divide-x md:divide-white/10">
       {HERO_STATS.map((stat, index) => (
         <motion.div
           key={stat.label}
@@ -160,12 +160,14 @@ function StatsRail() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.45, delay: index * 0.1 }}
-          className="rounded-2xl border border-white/10 bg-white/3 p-5"
+          className="md:px-8"
         >
-          <p className="text-xs uppercase tracking-[0.22em] text-cyan-400/80">
+          <p className="text-xs tracking-[0.22em] text-cyan-400/80 uppercase">
             Indicador {String(index + 1).padStart(2, '0')}
           </p>
-          <div className="mt-3 text-3xl font-semibold text-[#FAFAFA]">{stat.value}</div>
+          <div className="font-display mt-3 text-3xl font-semibold text-[#FAFAFA]">
+            {stat.value}
+          </div>
           <p className="mt-2 text-sm text-[#FFFFFFBF]">{stat.label}</p>
         </motion.div>
       ))}
